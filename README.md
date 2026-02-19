@@ -8,7 +8,7 @@
 
 | Feature | Description |
 |---------|-------------|
-| 📝 **AI Summarizer** | Paste any text and get structured, bullet-point summaries powered by Gemini AI |
+| 📝 **AI Summarizer** | Paste any text and get structured, bullet-point summaries powered by AI |
 | 🃏 **Flashcard Generator** | Auto-generate study flashcards from any content with flip-card UI |
 | ❓ **Quiz Generator** | Create multiple-choice quizzes with scoring, explanations, and instant feedback |
 | 🤖 **AI Study Tutor** | Interactive chat with an AI tutor for concept explanations and problem-solving |
@@ -19,7 +19,7 @@
 
 - **Frontend:** Next.js 15, React 19, TypeScript, Tailwind CSS 4
 - **Backend:** Next.js API Routes (serverless functions)
-- **AI:** Google Gemini 2.0 Flash via OpenRouter API
+- **AI:** StepFun Step-3.5 Flash via OpenRouter API
 - **Database:** SQLite (local dev) / In-memory store (production)
 - **Deployment:** Vercel
 - **Styling:** Custom dark theme with glassmorphism effects

@@ -1,5 +1,5 @@
 const OPENROUTER_KEY = process.env.OPENROUTER_API_KEY || '';
-const MODEL = 'google/gemini-2.0-flash-001';
+const MODEL = 'stepfun/step-3.5-flash:free';
 
 export async function aiComplete(systemPrompt: string, userMessage: string): Promise<string> {
   if (!OPENROUTER_KEY) {

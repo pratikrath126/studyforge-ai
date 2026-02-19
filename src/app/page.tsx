@@ -34,9 +34,9 @@ export default function Home() {
       </section>
       <section className="card text-center">
         <h2 className="text-2xl font-bold mb-2">Powered by Real AI</h2>
-        <p className="text-gray-400">StudyForge uses Gemini AI via OpenRouter for all features — no mock data, no fake responses.</p>
+        <p className="text-gray-400">StudyForge uses AI via OpenRouter for all features — no mock data, no fake responses.</p>
         <div className="flex items-center justify-center gap-4 mt-4 text-sm text-gray-500">
-          <span>Next.js 15</span>•<span>Tailwind CSS</span>•<span>SQLite</span>•<span>Gemini AI</span>•<span>OpenRouter</span>
+          <span>Next.js 15</span>•<span>Tailwind CSS</span>•<span>SQLite</span>•<span>StepFun AI</span>•<span>OpenRouter</span>
         </div>
       </section>
     </div>
