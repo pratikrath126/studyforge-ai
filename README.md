@@ -1,6 +1,6 @@
 # ⚡ StudyForge AI
 
-**AI-powered study platform** that helps students learn faster with real AI features — no mock data, no fake responses.
+**AI-powered study platform** that helps students learn faster with real AI features — no mock data, no fake responses
 
 🔗 **Live Demo:** [https://studyforge-ai-five.vercel.app](https://studyforge-ai-five.vercel.app)
 
