@@ -2,11 +2,16 @@ const OPENROUTER_KEY = process.env.OPENROUTER_API_KEY || '';
 const MODEL = 'google/gemini-2.0-flash-001';
 
 export async function aiComplete(systemPrompt: string, userMessage: string): Promise<string> {
+  if (!OPENROUTER_KEY) {
+    throw new Error('OPENROUTER_API_KEY is not configured');
+  }
   const res = await fetch('https://openrouter.ai/api/v1/chat/completions', {
     method: 'POST',
     headers: {
       'Authorization': `Bearer ${OPENROUTER_KEY}`,
       'Content-Type': 'application/json',
+      'HTTP-Referer': 'https://studyforge-ai-five.vercel.app',
+      'X-Title': 'StudyForge AI',
     },
     body: JSON.stringify({
       model: MODEL,
